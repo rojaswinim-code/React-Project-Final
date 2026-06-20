@@ -1,0 +1,207 @@
+/* Navbar */
+
+.navbar {
+  background: #0d6efd;
+  color: white;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.nav-links a:hover {
+  color: #ffd43b;
+}
+
+/* Container */
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Hero Section */
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1f");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  border-radius: 15px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 22px;
+  line-height: 1.8;
+}
+
+/* Cards */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+/* Doctors */
+
+.doctor-card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-card h3 {
+  color: #0d6efd;
+}
+
+/* Services Buttons */
+
+.service-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.service-links a {
+  text-decoration: none;
+  background: #0d6efd;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.service-links a:hover {
+  background: #084298;
+}
+
+/* Forms */
+
+form {
+  max-width: 600px;
+  margin: auto;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #084298;
+}
+
+/* Dashboard */
+
+.dashboard {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard h1 {
+  color: #0d6efd;
+}
+
+/* Footer */
+
+.footer {
+  background: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+}
